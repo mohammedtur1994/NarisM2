@@ -1,0 +1,16 @@
+{
+  "app_name": "T‑Talkie",
+  "login_title": "Giriş",
+  "username": "Kullanıcı adı",
+  "language": "Dil",
+  "continue": "Devam et",
+  "channel": "Kanal",
+  "enter_channel": "Kanal numarası girin (1‑5000)",
+  "push_to_talk": "Konuşmak için bas",
+  "favorites": "Favoriler",
+  "chat_placeholder": "Bir mesaj yaz…",
+  "connect_wifi": "Aynı Wi‑Fi üzerinde olduğunuzdan emin olun",
+  "save": "Kaydet",
+  "add_fav": "Favorilere ekle",
+  "remove_fav": "Favorilerden çıkar"
+}

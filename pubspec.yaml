@@ -1,0 +1,40 @@
+
+name: t_talkie
+description: T-Talkie - LAN Voice & Text Walkie Talkie (Wi-Fi, No Internet) with 5000 channels and multi-language UI.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  flutter_localizations:
+    sdk: flutter
+  provider: ^6.1.2
+  shared_preferences: ^2.2.3
+  uuid: ^4.4.0
+  connectivity_plus: ^6.0.4
+  permission_handler: ^11.3.1
+  flutter_sound: ^9.2.13
+  udp: ^5.0.3
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/langs/ar.json
+    - assets/langs/en.json
+    - assets/langs/ku.json
+    - assets/langs/fr.json
+    - assets/langs/it.json
+    - assets/langs/es.json
+    - assets/langs/tr.json
+    - assets/langs/tm.json

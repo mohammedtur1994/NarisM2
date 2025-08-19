@@ -1,0 +1,16 @@
+{
+  "app_name": "T‑Talkie",
+  "login_title": "Sign In",
+  "username": "Username",
+  "language": "Language",
+  "continue": "Continue",
+  "channel": "Channel",
+  "enter_channel": "Enter channel number (1‑5000)",
+  "push_to_talk": "Push to Talk",
+  "favorites": "Favorites",
+  "chat_placeholder": "Type a message…",
+  "connect_wifi": "Ensure devices are on the same Wi‑Fi",
+  "save": "Save",
+  "add_fav": "Add to favorites",
+  "remove_fav": "Remove from favorites"
+}
